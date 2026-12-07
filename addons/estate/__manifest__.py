@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
 {
-    'name': 'CRM',
+    'name': 'estate',
     'depends': ['base'],
 }
