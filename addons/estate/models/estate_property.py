@@ -16,9 +16,13 @@ class EstateProperty(models.Model):
     garage = fields.Boolean()
     garden = fields.Boolean()
     garden_area = fields.Integer()
-    garden_orientation = fields.Selection(selection = [
-        ("North"),
-        ("South"),
-        ("East"),
-        ("West")
-    ])
+    garden_orientation = fields.Selection(
+        string='Type',
+        selection = [
+            ("north","North"),
+            ("south","South"),
+            ("east","East"),
+            ("west","West")
+        ],
+        help = "Orientacion en la que se encuentra el jardin"
+    )
