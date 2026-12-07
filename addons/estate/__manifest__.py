@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {
-    'name': 'estate',
+    'name': 'Real Estate',
     'depends': ['base'],
     'author': 'Hector Licea',
     'license': 'LGPL-3'
