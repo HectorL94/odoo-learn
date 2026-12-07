@@ -2,4 +2,7 @@
 {
     'name': 'estate',
     'depends': ['base'],
+    'author': 'Hector Licea',
+    'license': 'LGPL-3'
+
 }
