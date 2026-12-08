@@ -3,6 +3,9 @@
     'name': 'Real Estate',
     'depends': ['base'],
     'author': 'Hector Licea',
-    'license': 'LGPL-3'
+    'license': 'LGPL-3',
+    'data': [
+        'security/ir.access.csv',
+    ]
 
 }
