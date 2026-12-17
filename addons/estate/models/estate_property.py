@@ -6,7 +6,7 @@ class EstateProperty(models.Model):
 
     name = fields.Char(required=True, string="Title")
     description = fields.Text()
-    postcode = fields.Char()
+    zipcode = fields.Char()
     date_availability = fields.Char()
     expected_price = fields.Float(required=True)
     selling_price = fields.Float()
