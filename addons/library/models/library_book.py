@@ -4,16 +4,16 @@ class LibraryBook(models.Model):
     _name = "library.book"
     _description = "Model for the books of the library"
 
-    name = fields.Char(required = True, string = "Book title")
-    isbn = fields.Char(index = True, string = "ISBN from a book")
-    summary = fields.Text(string = "Summary of the book to explain what you are gonna to see inside")
-    date_published = fields.Date(string = "Publication Date of the book")
-    pages = fields.Integer(string = "Number of pages of the book")
-    copies = fields.Integer(required = True, string = "Number of copies inside the magazine")
-    replacement_cost = fields.Float(string = "Cost if the book is stolen/loosed")
-    is_reference = fields.Boolean(string= "If it can be consulted only on the library", help = "Este es un texto de ayuda")
+    name = fields.Char(required = True, help = "Book title")
+    isbn = fields.Char(index = True, string = "ISBN", help = "ISBN from a book")
+    summary = fields.Text(help = "Summary of the book to explain what you are gonna to see inside")
+    date_published = fields.Date(help = "Publication Date of the book")
+    pages = fields.Integer(help = "Number of pages of the book")
+    copies = fields.Integer(required = True, help = "Number of copies inside the magazine")
+    replacement_cost = fields.Float(help = "Cost if the book is stolen/loosed")
+    is_reference = fields.Boolean(help = "Este es un texto de ayuda")
     cover_type = fields.Selection(
-        string = "If the book is Hardcover or Paperback",
+        string = "Cover Type",
         selection = [
             ("hardcover","Hardcover"),
             ("paperback","Paperback"),
