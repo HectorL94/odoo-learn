@@ -10,7 +10,7 @@ class LibraryBook(models.Model):
     date_published = fields.Date(string = "Publication Date of the book")
     pages = fields.Integer(string = "Number of pages of the book")
     copies = fields.Integer(required = True, string = "Number of copies inside the magazine")
-    replacement_cost = fields.Float(required = True, string = "Cost if the book is stolen/loosed")
+    replacement_cost = fields.Float(string = "Cost if the book is stolen/loosed")
     is_reference = fields.Boolean(string= "If it can be consulted only on the library", help = "Este es un texto de ayuda")
     cover_type = fields.Selection(
         string = "If the book is Hardcover or Paperback",
