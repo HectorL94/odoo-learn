@@ -4,7 +4,7 @@ class LibraryBook(models.Model):
     _name = "library.book"
     _description = "Model for the books of the library"
 
-    name = fields.Text(required = True, string = "Book title")
+    name = fields.Char(required = True, string = "Book title")
     isbn = fields.Char(index = True, string = "ISBN from a book")
     summary = fields.Text(string = "Summary of the book to explain what you are gonna to see inside")
     date_published = fields.Date(string = "Publication Date of the book")
