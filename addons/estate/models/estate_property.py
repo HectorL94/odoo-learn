@@ -19,7 +19,7 @@ class EstateProperty(models.Model):
     garden_orientation = fields.Selection(
         string='Type',
         selection = [
-            ("nnorth","Nnorth"),
+            ("nnorth","North"),
             ("south","South"),
             ("east","East"),
             ("west","West")
