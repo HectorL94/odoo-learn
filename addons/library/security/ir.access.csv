@@ -1,3 +1,3 @@
 id,name,model_id,group_id/id,operation,domain
-library_normal_employee, Library Employee, library.book, base.group_user, r,
-library_admin, Library Admin, library.book, base.group_system, crud,
+library_normal_employee,Library Employee,library.book,base.group_user,r,
+library_admin,Library Admin,library.book,base.group_system,crud,
