@@ -4,5 +4,8 @@
     "summary": "Real Test for a Library App",
     "author":"Hector Licea",
     "license":"LGPL-3",
-    "depends": ["base"]
+    "depends": ["base"],
+    "data": [
+        "security/ir.access.csv",
+    ]
 }
