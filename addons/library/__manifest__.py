@@ -7,5 +7,7 @@
     "depends": ["base"],
     "data": [
         "security/ir.access.csv",
+        "views/library_property_views.xml",
+        "views/library_menus.xml"
     ]
 }
