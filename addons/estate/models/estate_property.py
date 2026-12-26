@@ -25,8 +25,8 @@ class EstateProperty(models.Model):
             ("west","West")
         ],
         help = "Orientacion en la que se encuentra el jardin"
-    ),
-    active = fields.Boolean(default=True),
+    )
+    active = fields.Boolean(default=True)
     state = fields.Selection(
         string= "State",
         selection=[
