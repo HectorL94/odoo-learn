@@ -31,6 +31,7 @@ class LibraryBook(models.Model):
     ) 
     condition = fields.Selection(
         required=True,
+        copy = False,
         default = 'good',
         selection=[
             ('good','Good'),
