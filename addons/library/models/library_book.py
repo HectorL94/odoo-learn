@@ -23,7 +23,11 @@ class LibraryBook(models.Model):
         ]
     )
     active = fields.Boolean(default=True)
-    date_acquired = fields.Date(string="Acquired On",default=lambda self: fields.Date.add(fields.Date.today())) 
+    date_acquired = fields.Date(
+        string="Acquired On",
+        default=lambda self: fields.Date.add(fields.Date.today()),
+        readonly = True
+    ) 
     condition = fields.Selection(
         required=True,
         default = 'good',
@@ -31,5 +35,6 @@ class LibraryBook(models.Model):
             ('good','Good'),
             ('worn','Worn'),
             ('damaged','Damaged')
-        ])
+        ]
+    )
     pass
