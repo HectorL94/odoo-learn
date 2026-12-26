@@ -29,6 +29,8 @@ class EstateProperty(models.Model):
     active = fields.Boolean(default=True)
     state = fields.Selection(
         string= "State",
+        copy=False,
+        default='new',
         selection=[
             ('new','New'),
             ('offer_received','Offer Received'),
