@@ -26,7 +26,8 @@ class LibraryBook(models.Model):
     date_acquired = fields.Date(
         string="Acquired On",
         default=lambda self: fields.Date.add(fields.Date.today()),
-        readonly = True
+        readonly = True,
+        copy = False
     ) 
     condition = fields.Selection(
         required=True,
